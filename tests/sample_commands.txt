@@ -1,0 +1,13 @@
+echo hello world
+ls -la
+ls | wc -l
+ls -la | grep .cpp | wc -l
+echo test > out.txt
+cat out.txt
+echo appended >> out.txt
+cat out.txt
+cat < out.txt
+ls -la | sort | head -n 3 | wc -l
+this_command_does_not_exist
+|
+cat <

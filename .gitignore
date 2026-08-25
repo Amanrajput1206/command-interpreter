@@ -1,0 +1,10 @@
+build/
+*.o
+core
+core.*
+
+.claude/
+CLAUDE.md
+
+PROJECT_PLAN.md
+
